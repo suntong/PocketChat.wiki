@@ -6,7 +6,7 @@
 
 ### [PocketChat](https://github.com/suntong/PocketChat)
 
-Machine A (DNS named `MA`): 
+Machine A (DNS named `MofA`): 
 
 ```sh
 chat-server &
@@ -18,7 +18,7 @@ chat-client
 Machine B:
 
 ```
-chat-client MA
+chat-client MofA
 ```
 
 Sample session:
