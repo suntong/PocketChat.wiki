@@ -27,6 +27,8 @@ Sample session:
 Input your name: B
 You are B
 A: fafi34f
+afafafafasf
+B: afafafafasf
 -- A has left
 -- A has arrived
 2023/07/08 08:03:28 done
